@@ -1,4 +1,5 @@
 	{
+	"capabilities": ["pbr"],
 	"format_version": 2,
 	"metadata": {
 		"product_type": "addon",
@@ -12,7 +13,7 @@
 		"min_engine_version": [
 			1,
 			21,
-			0
+			120
 		],
 		"uuid": "2b7e4961-39bb-47ca-a06d-aa03dd15c007",
 		"version": [
